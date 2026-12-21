@@ -1,0 +1,6 @@
+logger Execution started
+Execution started
+Launching the url
+https://www.saucedemo.com/
+undefined
+test ended

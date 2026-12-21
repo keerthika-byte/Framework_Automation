@@ -1,0 +1,4 @@
+logger Execution started
+Execution started
+Launching the url
+test ended
