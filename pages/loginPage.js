@@ -1,5 +1,5 @@
-import { Baseclass } from "./baseclass"; //Imports the Baseclass from the baseclass.js file.
-import {waitForElement} from "../utils/waitForElement"; //Imports the waitForElement function from the utils/waitForElement.js file.
+import { Baseclass } from "./basePage"; //Imports the Baseclass from the baseclass.js file.
+// import {waitForElement} from "../utils/waitForElement"; //Imports the waitForElement function from the utils/waitForElement.js file.
 import { clearScreenDown } from "node:readline";
 
 export class LoginPage extends Baseclass {  //Makes the class available to other files.
