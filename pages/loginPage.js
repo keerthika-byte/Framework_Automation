@@ -14,6 +14,7 @@ export class LoginPage extends Baseclass {  //Makes the class available to other
 
     async navigate(){clearScreenDown
         await this.page.goto('/')
+        console.log("test")
     }
  
     //browser actions will happens here
